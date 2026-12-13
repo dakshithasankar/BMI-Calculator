@@ -27,6 +27,15 @@ BMI = Weight (kg) / Height (m)²
 3. Open the project folder.
 4. Run the program using Python.
 
+
+
+## Project Output
+
+Here is a sample output of my BMI Calculator:
+
+![BMI Calculator Output](BMI-Calculator-Output.png)
+
+
 ## Project Purpose
 To apply Python programming skills to a simple healthcare-related application.
 
